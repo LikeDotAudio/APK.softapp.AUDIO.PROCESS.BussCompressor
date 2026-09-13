@@ -1,0 +1,13 @@
+{
+  "id": "BussCompressor",
+  "name": "Buss Compressor",
+  "icon": "\ud83c\udf9b\ufe0f",
+  "group": "Pipeline",
+  "subGroup": "01 \u00b7 Event",
+  "kind": "web",
+  "class": "execution",
+  "description": "EVENT: BUSS COMPRESSOR \u2014 VCA master buss compressor DSP processor (oaBussComp), SSL-style glue dynamics & sidechain filters.",
+  "topic": "APK.audio/Gui/Display/BussCompressor",
+  "autostart": false,
+  "app": "APK:Softapps/AUDIO.BussCompressor/index.html"
+}
