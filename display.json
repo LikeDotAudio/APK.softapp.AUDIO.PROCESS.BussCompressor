@@ -9,5 +9,5 @@
   "description": "EVENT: BUSS COMPRESSOR \u2014 VCA master buss compressor DSP processor (oaBussComp), SSL-style glue dynamics & sidechain filters.",
   "topic": "APK.audio/Gui/Display/BussCompressor",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO.PROCESS.BussCompressor/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.PROCESS.BussCompressor/index.html"
 }
