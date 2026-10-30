@@ -1,13 +1,14 @@
 {
   "id": "BussCompressor",
   "name": "Buss Compressor",
-  "icon": "\ud83c\udf9b\ufe0f",
+  "icon": "🎛️",
   "group": "Pipeline",
-  "subGroup": "01 \u00b7 Event",
+  "subGroup": "01 · Event",
   "kind": "web",
   "class": "execution",
-  "description": "EVENT: BUSS COMPRESSOR \u2014 VCA master buss compressor DSP processor (oaBussComp), SSL-style glue dynamics & sidechain filters.",
-  "topic": "APK.audio/Gui/Display/BussCompressor",
+  "description": "EVENT: BUSS COMPRESSOR — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The buss compressor runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/BussCompressor/oaBussComp.js).",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.PROCESS.BussCompressor/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.PROCESS.BussCompressor/index.html",
+  "entry": "index.html",
+  "tech": "web"
 }
