@@ -4,7 +4,7 @@ Is `AUDIO.PROCESS.BussCompressor` deployed? Written by `.apk.scripts/smoke.py` f
 
 ← [Wiki home](../README.md)
 
-**✅ PASS** — 2/2 checks, since 2026-10-30 12:50 EDT
+**✅ PASS** — 2/2 checks, since 2026-10-30 12:51 EDT
 
 | Check | Target | Result | Detail |
 |---|---|---|---|
@@ -13,4 +13,4 @@ Is `AUDIO.PROCESS.BussCompressor` deployed? Written by `.apk.scripts/smoke.py` f
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/AUDIO/AUDIO.PROCESS.BussCompressor`
 
-<!-- smoke:sig 65b5c7a10b31 since 2026-10-30 12:50 EDT -->
+<!-- smoke:sig 6acebe66297c since 2026-10-30 12:51 EDT -->
