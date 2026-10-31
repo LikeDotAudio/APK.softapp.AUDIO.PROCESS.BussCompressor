@@ -4,11 +4,8 @@
   "icon": "🎛️",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "kind": "web",
-  "class": "execution",
-  "description": "EVENT: BUSS COMPRESSOR — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The buss compressor runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/BussCompressor/oaBussComp.js).",
-  "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.PROCESS.BussCompressor/index.html",
+  "route": "#/busscompressor",
+  "description": "EVENT: BUSS COMPRESSOR — a launcher entry for the desk window Master Buss Comp (route #/busscompressor): the buss compressor (the master bus every channel sums into) runs in AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/BussCompressor/oaBussComp.js). This folder holds no engine and publishes nothing; opening the tile opens that window (launcher pointer, PLAN-3415.01 convention).",
   "entry": "index.html",
   "tech": "web"
 }
