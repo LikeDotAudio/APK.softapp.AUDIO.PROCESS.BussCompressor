@@ -26,3 +26,6 @@ How it is built, tested and shipped, and where it lands.
 - **Sampler linked by portal path, not sibling folder** — `index.html` links `/APK:Softapps/AUDIO/AUDIO.Sampler/index.html` (the path the OS catalogue's `Sampler` entry uses) instead of `../AUDIO.Sampler/`, and the tile itself goes by route `#/busscompressor`.
 
 Tested: OsApi `walk_project()` on this folder (route carried, entry found, stage 01); `apk-palette.css` present and its test passing in WEB.Frontend-Assets (`node SRC/FrontEnd/shared/apk-palette.test.js`); AUDIO.Sampler `npm test` green (the effect's own tests).
+
+## Releases
+- **Released `2.0.0`, tag `v2.0.0`** (2026-11-01, ROAD-3452, the owner's V2) — no SDK pin; every manifest says 2.0.0; GitHub release `v2.0.0`.
